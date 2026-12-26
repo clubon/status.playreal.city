@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 696,
-    "timeDay": 524,
-    "timeWeek": 560,
-    "timeMonth": 607,
-    "timeYear": 656,
+    "time": 695,
+    "timeDay": 653,
+    "timeWeek": 576,
+    "timeMonth": 606,
+    "timeYear": 655,
     "dailyMinutesDown": {}
   },
   {
@@ -23,18 +23,19 @@
     "icon": "https://craft.playreal.city/bonbon.png",
     "slug": "playreal-com-tw",
     "status": "down",
-    "uptime": "49.87%",
+    "uptime": "49.84%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 347,
-    "timeDay": 117,
-    "timeWeek": 157,
-    "timeMonth": 308,
+    "time": 346,
+    "timeDay": 197,
+    "timeWeek": 166,
+    "timeMonth": 312,
     "timeYear": 320,
     "dailyMinutesDown": {
-      "2026-12-25": 290,
+      "2026-12-26": 286,
+      "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -397,8 +398,7 @@
       "2025-12-30": 1440,
       "2025-12-29": 1440,
       "2025-12-28": 1440,
-      "2025-12-27": 1440,
-      "2025-12-26": 1440
+      "2025-12-27": 1440
     }
   },
   {
@@ -413,10 +413,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 362,
-    "timeDay": 431,
-    "timeWeek": 379,
-    "timeMonth": 397,
-    "timeYear": 348,
+    "timeDay": 484,
+    "timeWeek": 437,
+    "timeMonth": 400,
+    "timeYear": 349,
     "dailyMinutesDown": {
       "2026-04-09": 63
     }
@@ -432,11 +432,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 356,
-    "timeDay": 269,
-    "timeWeek": 284,
-    "timeMonth": 317,
-    "timeYear": 356,
+    "time": 354,
+    "timeDay": 505,
+    "timeWeek": 348,
+    "timeMonth": 319,
+    "timeYear": 357,
     "dailyMinutesDown": {
       "2026-02-03": 55
     }
